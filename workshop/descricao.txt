@@ -1,0 +1,16 @@
+[h1]Bruno's Tallbird Pocket[/h1]
+
+Um espaço extra no inventário, exclusivo para um ovo de tallbird. Só isso.
+
+[list]
+[*]Arraste o ovo até o espaço ou clique nele com o botão direito
+[*]Aceita o ovo inteiro e o ovo rachado
+[*]Ao pegar um ovo do chão com o espaço vazio, ele vai direto para lá
+[*]Para comer o ovo, pegue-o com o mouse e clique com o botão direito no seu personagem
+[/list]
+
+[h2]Importante[/h2]
+[list]
+[*]Todos os jogadores do servidor precisam do mod
+[*]Tire o ovo do espaço antes de desativar o mod, senão ele se perde
+[/list]
